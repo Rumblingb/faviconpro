@@ -1,0 +1,22 @@
+name: faviconpro
+description: Favicon generator from image/text for AI agents
+author: AgentPay Labs
+repository: https://github.com/Rumblingb/faviconpro
+keywords:
+  - favicon
+  - icon
+  - image
+  - text
+  - generator
+  - mcp
+  - ai-agent
+tools:
+  - name: favicon_from_text
+    description: Generate favicon HTML tags and manifest.json from text
+  - name: favicon_from_image
+    description: Generate favicon HTML tags and manifest.json from base64 image
+pricing:
+  free_tier: 50 calls
+  pro_tier: "$7/month unlimited"
+  stripe_link: https://buy.stripe.com/test_4gY5v62sXe7Z4aE000
+  pro_key: PROL_AGENTPAY_DEMO
